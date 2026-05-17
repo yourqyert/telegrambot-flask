@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "name": "Teacher",
+        "salary": 1000,
+        "department": "Education",
+        "worked_since": 2019
+    },
+    {
+        "id": 2,
+        "name": "Nurzhan",
+        "salary": 300000,
+        "department": "IB",
+        "worked_since": 2024
+    }
+]
